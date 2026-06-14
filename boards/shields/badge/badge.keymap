@@ -16,5 +16,17 @@
                 &studio_unlock
             >;
         };
+
+        test_layer { //Layer 1
+
+            bindings = <
+                &kp A
+                &kp A
+                &kp A
+                &kp A
+                &kp A
+                &kp A
+                
+        };
     };
  };
